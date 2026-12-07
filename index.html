@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Кто ты из мира Гарри Поттера?</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="start-screen" class="container">
+        <h1>Кто ты из мира Гарри Поттера?</h1>
+        <p>Ответь на 17 вопросов о своём характере, чтобы узнать, какой персонаж тебе ближе всего.</p>
+        <div class="input-group">
+            <input type="text" id="username-input" placeholder="Введи своё имя...">
+            <button id="start-btn">Начать опрос</button>
+        </div>
+    </div>
+
+    <div id="quiz-screen" class="container hidden">
+        <div id="question-counter" class="counter">Вопрос 1 из 10</div>
+        <h2 id="question-text">Текст вопроса</h2>
+        <div id="options-container" class="options">
+        </div>
+    </div>
+
+    <div id="result-screen" class="container hidden">
+        <h2>Твой результат, <span id="res-username"></span>!</h2>
+        <div class="result-card">
+            <div id="res-house" class="badge">Факультет</div>
+            <h1 id="res-character">Имя Персонажа</h1>
+            <p id="res-description">Описание персонажа</p>
+        </div>
+        <button id="restart-btn">Пройти ещё раз</button>
+    </div>
+
+    <div class="container">
+        <div class="stats-header">
+            <h3>Статистика прохождений</h3>
+            <div>
+                <button class="secondary" id="export-btn">Скачать Excel (CSV)</button>
+                <button class="secondary" id="clear-btn">Очистить</button>
+            </div>
+        </div>
+        
+        <table>
+            <thead>
+                <tr>
+                    <th>Имя</th>
+                    <th>Персонаж</th>
+                    <th>Дата</th>
+                </tr>
+            </thead>
+            <tbody id="stats-table-body">
+            </tbody>
+        </table>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
